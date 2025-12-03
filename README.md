@@ -1,2 +1,2 @@
-# lamina-o.github.io
+# laminaco.github.io
 luta livre
